@@ -1,119 +1,120 @@
+<div align="center">
+
 # Hi 👋, I'm Shaheen Sardar
 
-### ☁️ Cloud & DevOps Engineer | AWS Solutions Architecture
+---
 
-I build and explore **secure, scalable, highly available, and resilient cloud infrastructure** using AWS, Linux, Docker, Terraform, CI/CD, and automation.
+## ☁️ Cloud Solutions Architecture | ⚙️ Cloud DevOps Engineering
 
-My current focus is strengthening my skills in **AWS Solutions Architecture and DevOps Engineering** through hands-on labs, production-style projects, infrastructure automation, troubleshooting, and cloud infrastructure research.
+**Designing secure, scalable, highly available, and resilient cloud infrastructure through architecture, automation, and DevOps.**
 
 ---
 
-## 🚀 What I Focus On
+</div>
 
-* ☁️ Designing scalable and highly available AWS architectures
-* 🏗️ Building infrastructure using Terraform and Infrastructure as Code
-* 🐧 Linux server administration and troubleshooting
-* 🐳 Containerized application deployment with Docker
-* ⚙️ CI/CD and deployment automation
-* 🔐 AWS IAM, security, networking, and access control
-* 📊 Monitoring and operational visibility with Amazon CloudWatch
-* ♻️ High availability, disaster recovery, and automated recovery
-* 🔬 Experimental research in cloud infrastructure reliability
+## 👩‍💻 About Me
+
+Cloud & DevOps engineer focused on **Cloud Solutions Architecture**, with **AWS as my primary cloud platform**.
+
+I build hands-on projects around cloud infrastructure, automation, Linux, containers, monitoring, high availability, and disaster recovery.
+
+> **Architect → Build → Automate → Monitor → Recover → Improve**
 
 ---
 
-## 🛠️ Cloud & DevOps Stack
+## 🧰 Tech Stack
 
-### ☁️ AWS & Cloud Architecture
+### ☁️ Cloud
 
-`EC2` `S3` `IAM` `VPC` `EBS` `ELB` `Auto Scaling` `Route 53` `RDS` `CloudWatch` `Lambda` `Systems Manager`
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=white)](https://aws.amazon.com/)
+[![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge\&logo=amazonec2\&logoColor=white)](https://aws.amazon.com/ec2/)
+[![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge\&logo=amazons3\&logoColor=white)](https://aws.amazon.com/s3/)
+[![RDS](https://img.shields.io/badge/RDS-527FFF?style=for-the-badge\&logo=amazonrds\&logoColor=white)](https://aws.amazon.com/rds/)
+[![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge\&logo=awslambda\&logoColor=white)](https://aws.amazon.com/lambda/)
+[![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge\&logo=amazoncloudwatch\&logoColor=white)](https://aws.amazon.com/cloudwatch/)
 
-### ⚙️ DevOps & Infrastructure
+### ⚙️ DevOps & Automation
 
-`Terraform` `Docker` `Git` `GitHub` `CI/CD` `Bash`
+[![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge\&logo=terraform\&logoColor=white)](https://developer.hashicorp.com/terraform)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)](https://www.docker.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)](https://github.com/features/actions)
+[![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge\&logo=gnubash\&logoColor=white)](https://www.gnu.org/software/bash/)
 
-### 🐧 Systems & Networking
+### 🐧 Systems
 
-`Linux` `Nginx` `SSH` `TCP/IP` `CIDR` `Routing` `DNS`
-
-### 📈 Reliability & Operations
-
-`Monitoring` `High Availability` `Disaster Recovery` `Backup & Restore` `Automation` `Troubleshooting`
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)](https://www.kernel.org/)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)](https://ubuntu.com/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)](https://git-scm.com/)
+[![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge\&logo=nginx\&logoColor=white)](https://nginx.org/)
 
 ---
 
-## 🚀 Featured Engineering Work
+## 🚀 What I Build
+
+☁️ **Cloud Architecture** — VPC, compute, storage, databases, networking, security and scalable AWS infrastructure
+
+⚙️ **Cloud DevOps** — Terraform, Docker, CI/CD, Linux and infrastructure automation
+
+📊 **Cloud Operations** — Monitoring, troubleshooting, logging and operational visibility
+
+♻️ **Reliability Engineering** — High availability, automated recovery and disaster recovery
+
+🔬 **Cloud Research** — Experimental evaluation of failure detection, self-healing and recovery systems
+
+---
+
+## 🔬 Featured Work
 
 ### ♻️ AWS Container Self-Healing
 
-Automated failure detection and recovery for Dockerized applications running on AWS EC2 using monitoring and automation services.
+Automated failure detection and recovery for Dockerized workloads running on AWS EC2.
 
-**Technologies:** AWS EC2 • Docker • Amazon CloudWatch • AWS Lambda • AWS Systems Manager
+[![Repository](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge\&logo=github)](https://github.com/ShaheenSardar/aws-container-self-healing)
 
----
-
-### 🛡️ AWS Disaster Recovery Automation
-
-Exploring automated disaster recovery for AWS workloads using infrastructure automation, EBS snapshots, and remote recovery operations.
-
-**Technologies:** AWS EC2 • Amazon EBS • Terraform • AWS Systems Manager • Linux
+`AWS` `EC2` `Docker` `CloudWatch` `Lambda` `Systems Manager`
 
 ---
 
-### 🌐 Enterprise Web Application on AWS
+### 🛡️ Disaster Recovery & Business Continuity
 
-AWS web application deployment focused on scalability, automated delivery, monitoring, and highly available infrastructure.
+Cloud and infrastructure resilience work focused on recovery, availability, automation, and business continuity.
 
-**Technologies:** AWS • EC2 • Auto Scaling • Load Balancing • CI/CD • Monitoring
+[![Repository](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge\&logo=github)](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)
 
----
-
-## 🔬 Cloud Infrastructure Research
-
-My research interests focus on:
-
-* Cloud infrastructure reliability
-* Automated failure detection
-* Container self-healing
-* Disaster recovery
-* Infrastructure automation
-* High availability
-* Recovery-time optimization
-* Reproducible cloud experiments
-
-I am building research projects that combine **practical AWS engineering with experimental evaluation and reproducible infrastructure**.
+`Disaster Recovery` `High Availability` `Automation` `Infrastructure`
 
 ---
 
-## 📚 Currently Building
+## 🎯 Current Focus
 
-* AWS Solutions Architecture expertise
-* Production-style AWS architecture projects
-* Terraform-based infrastructure automation
-* CI/CD pipelines
-* Cloud monitoring and observability
-* Secure AWS networking
-* High availability and disaster recovery systems
-* Cloud infrastructure research projects
+**Cloud Solutions Architecture**
 
----
+**Cloud DevOps Engineering**
 
-## 🎯 Engineering Approach
+**Terraform & Infrastructure as Code**
 
-I try to approach every serious project as:
+**CI/CD & Automation**
 
-**Problem → Architecture → Implementation → Automation → Testing → Troubleshooting → Documentation → Results**
-
-My goal is not only to deploy infrastructure, but to understand **why an architecture works, how it fails, how it recovers, and how it can be improved**.
+**Cloud Reliability & Disaster Recovery**
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Connect
 
-* 💼 LinkedIn — Coming soon
-* 🌐 Portfolio — Coming soon
-* ✍️ Technical Blog — Coming soon
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-ShaheenSardar-181717?style=for-the-badge\&logo=github)](https://github.com/ShaheenSardar)
+
+**LinkedIn • Portfolio • Technical Blog — coming next**
+
+</div>
 
 ---
 
-### ⚡ Building cloud systems one architecture, experiment, and deployment at a time.
+<div align="center">
+
+### ☁️ Architect. ⚙️ Automate. 📊 Observe. ♻️ Recover.
+
+**Building resilient cloud systems through architecture and automation.**
+
+</div>
