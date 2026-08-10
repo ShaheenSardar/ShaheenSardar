@@ -2,11 +2,9 @@
 
 # Hi 👋, I'm Shaheen Sardar
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Cloud+Solutions+Architecture;Cloud+DevOps+Engineering;Designing+Secure+%26+Scalable+Cloud+Infrastructure;Automating+Infrastructure+with+Terraform+%26+CI%2FCD;Building+Resilient+Cloud+Systems" alt="Typing SVG" />
+## ☁️ Cloud Solutions Architecture | ⚙️ Cloud DevOps Engineering
 
-### ☁️ Cloud Solutions Architecture | ⚙️ Cloud DevOps Engineering
-
-Building **secure, scalable, highly available, and resilient cloud infrastructure** with AWS, Infrastructure as Code, automation, and modern DevOps practices.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Architecting+Secure+%26+Scalable+Cloud+Systems;Automating+Infrastructure+with+Terraform;Building+Reliable+CI%2FCD+Workflows;Engineering+Highly+Available+Cloud+Infrastructure;Designing+for+Reliability%2C+Recovery+%26+Scale" alt="Typing SVG" />
 
 </div>
 
@@ -14,11 +12,17 @@ Building **secure, scalable, highly available, and resilient cloud infrastructur
 
 ## 👩‍💻 About Me
 
-I am building my career around **Cloud Solutions Architecture and Cloud DevOps Engineering**, with **AWS as my primary cloud platform**.
+<img align="right" width="330" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Cloud and DevOps Engineering"/>
 
-My work focuses on cloud architecture, Linux, infrastructure automation, containers, CI/CD, monitoring, high availability, disaster recovery, and cloud reliability.
+I am building my career around **Cloud Solutions Architecture** and **Cloud DevOps Engineering**, with **AWS as my primary cloud platform**.
 
-> **Architect → Build → Automate → Monitor → Recover → Improve**
+I focus on designing cloud infrastructure that is **secure, scalable, highly available, observable, and resilient** — then automating how that infrastructure is provisioned, deployed, monitored, and recovered.
+
+My learning is driven by **hands-on labs, architecture projects, Infrastructure as Code, CI/CD, containers, Linux, troubleshooting, and cloud reliability research**.
+
+<br clear="right"/>
+
+> **Architect → Build → Automate → Observe → Recover → Improve**
 
 ---
 
@@ -26,74 +30,75 @@ My work focuses on cloud architecture, Linux, infrastructure automation, contain
 
 <div align="center">
 
-<a href="https://aws.amazon.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="70" height="70" alt="AWS"/>
+<a href="https://aws.amazon.com/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="60" height="60" alt="AWS"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 
-<a href="https://developer.hashicorp.com/terraform" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="55" height="55" alt="Terraform"/>
+<a href="https://developer.hashicorp.com/terraform">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="52" height="52" alt="Terraform"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 
-<a href="https://www.docker.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" alt="Docker"/>
+<a href="https://www.docker.com/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="52" height="52" alt="Docker"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 
-<a href="https://www.linux.org/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="55" height="55" alt="Linux"/>
+<a href="https://kubernetes.io/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="52" height="52" alt="Kubernetes"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" height="55" alt="Git"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://github.com/features/actions" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="55" height="55" alt="GitHub Actions"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://www.gnu.org/software/bash/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="55" height="55" alt="Bash"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://nginx.org/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="55" height="55" alt="Nginx"/>
+<a href="https://www.jenkins.io/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" width="52" height="52" alt="Jenkins"/>
 </a>
 
-</div>
+<br><br>
 
-<br>
+<a href="https://github.com/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="52" height="52" alt="GitHub"/>
+</a>
+&nbsp;&nbsp;
 
-<div align="center">
+<a href="https://github.com/features/actions">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="52" height="52" alt="GitHub Actions"/>
+</a>
+&nbsp;&nbsp;
 
-**AWS • Terraform • Docker • Linux • Git • GitHub Actions • Bash • Nginx**
+<a href="https://learn.microsoft.com/powershell/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="52" height="52" alt="PowerShell"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.gnu.org/software/bash/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="52" height="52" alt="Bash"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://www.linux.org/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="52" height="52" alt="Linux"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://nginx.org/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="52" height="52" alt="Nginx"/>
+</a>
 
 </div>
 
 ---
 
-## ☁️ What I Focus On
+## ☁️ What I Work On
 
-### 🏗️ Cloud Solutions Architecture
+**Cloud Solutions Architecture**
+Secure networking • Compute • Storage • Databases • Scalability • High Availability • Disaster Recovery
 
-Designing infrastructure around:
+**Cloud DevOps Engineering**
+Terraform • Docker • Kubernetes • CI/CD • Jenkins • GitHub Actions • Linux • Bash • PowerShell • Automation
 
-`Compute` • `Networking` • `Storage` • `Databases` • `Security`
-
-`Scalability` • `High Availability` • `Monitoring` • `Disaster Recovery`
-
-### ⚙️ Cloud DevOps Engineering
-
-Building and automating infrastructure using:
-
-`Terraform` • `Docker` • `CI/CD` • `GitHub Actions`
-
-`Linux` • `Bash` • `Monitoring` • `Automation`
+**Cloud Operations & Reliability**
+Monitoring • Troubleshooting • Failure Detection • Recovery Automation • Infrastructure Resilience
 
 ---
 
@@ -103,43 +108,39 @@ Building and automating infrastructure using:
 
 Automated failure detection and recovery for Dockerized workloads running on AWS EC2.
 
-**Stack:** `AWS` `EC2` `Docker` `CloudWatch` `Lambda` `Systems Manager`
+`AWS` `EC2` `Docker` `CloudWatch` `Lambda` `Systems Manager`
 
-[**View Project →**](https://github.com/ShaheenSardar/aws-container-self-healing)
+[**View Repository →**](https://github.com/ShaheenSardar/aws-container-self-healing)
 
 ---
 
 ### 🛡️ Disaster Recovery & Business Continuity
 
-Infrastructure resilience work focused on availability, disaster recovery, recovery workflows, and business continuity.
+Infrastructure resilience work focused on availability, recovery workflows, automation, and disaster recovery.
 
-**Focus:** `Disaster Recovery` `High Availability` `Automation` `Infrastructure Resilience`
+`Disaster Recovery` `High Availability` `Automation` `Infrastructure Resilience`
 
-[**View Project →**](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)
+[**View Repository →**](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)
 
 ---
 
 ### 🌐 AWS Enterprise Infrastructure
 
-AWS architecture work focused on scalable infrastructure, availability, monitoring, load balancing, and CI/CD.
+AWS infrastructure project focused on architecture, scalability, monitoring, load balancing, and CI/CD.
 
-**Focus:** `AWS Architecture` `EC2` `Auto Scaling` `Load Balancing` `Monitoring` `CI/CD`
+`AWS` `EC2` `Auto Scaling` `Load Balancing` `Monitoring` `CI/CD`
 
-[**View Project →**](https://github.com/ShaheenSardar/AWS-Enterprise-Project)
+[**View Repository →**](https://github.com/ShaheenSardar/AWS-Enterprise-Project)
 
 ---
 
 ## 🔬 Cloud Infrastructure Research
 
-I am also exploring practical research around:
+My research interests include:
 
-* Automated failure detection
-* Container self-healing
-* Cloud infrastructure reliability
-* Disaster recovery
-* Recovery automation
-* High availability
-* Infrastructure resilience
+`Cloud Reliability` • `Automated Failure Detection` • `Self-Healing`
+
+`Disaster Recovery` • `High Availability` • `Recovery Automation`
 
 > **Build it. Test it. Break it safely. Measure it. Automate the recovery.**
 
@@ -149,29 +150,15 @@ I am also exploring practical research around:
 
 <div align="center">
 
-`Cloud Solutions Architecture`
+**☁️ Cloud Solutions Architecture**
 
-`Cloud DevOps Engineering`
+**⚙️ Cloud DevOps Engineering**
 
-`AWS`
+**🏗️ Infrastructure as Code**
 
-`Terraform`
+**🔁 CI/CD & Automation**
 
-`Infrastructure as Code`
-
-`CI/CD`
-
-`Cloud Reliability`
-
-</div>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ShaheenSardar&show_icons=true&hide_border=true&rank_icon=github" alt="Shaheen Sardar GitHub Stats" />
+**♻️ Cloud Reliability & Disaster Recovery**
 
 </div>
 
@@ -182,7 +169,7 @@ I am also exploring practical research around:
 <div align="center">
 
 <a href="https://github.com/ShaheenSardar">
-  <img src="https://img.shields.io/badge/GitHub-ShaheenSardar-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-ShaheenSardar-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
@@ -197,6 +184,6 @@ I am also exploring practical research around:
 
 ### ☁️ Architect • ⚙️ Automate • 📊 Observe • ♻️ Recover
 
-**Building resilient cloud systems through architecture and automation.**
+**Engineering resilient cloud infrastructure through architecture and automation.**
 
 </div>
