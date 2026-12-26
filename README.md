@@ -33,12 +33,12 @@ I enjoy turning infrastructure requirements into practical cloud solutions throu
 
 ---
 
-## ☁️ Cloud Platforms
+## ☁️ Cloud Platforms & Technologies
 
-### 🟠 Amazon Web Services — Primary Cloud
+### 🟠 Amazon Web Services (AWS) — Primary Cloud
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws" height="55" alt="AWS"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=aws" height="65" alt="AWS"/>
 </p>
 
 <p>
@@ -56,54 +56,62 @@ I enjoy turning infrastructure requirements into practical cloud solutions throu
 
 ### 🔵 Microsoft Azure
 
-<p>
-<img src="https://skillicons.dev/icons?i=azure" height="55" alt="Microsoft Azure"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=azure" height="65" alt="Microsoft Azure"/>
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Azure_Virtual_Machines-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Virtual_Machines-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Virtual_Networks-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Load_Balancer-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/RBAC-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Azure_Policy-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Management_Groups-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cost_Management-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 
 ### 🔴 Huawei Cloud
 
-<p>
-<img src="https://www.vectorlogo.zone/logos/huaweicloud/huaweicloud-icon.svg" height="55" alt="Huawei Cloud"/>
+<p align="left">
+<img src="https://www.vectorlogo.zone/logos/huaweicloud/huaweicloud-icon.svg" height="65" alt="Huawei Cloud"/>
+<img src="https://www.vectorlogo.zone/logos/huawei/huawei-icon.svg" height="55" alt="Huawei"/>
 </p>
 
-**Huawei Cloud — HCCDA Tech Essentials**
+**Huawei Cloud | HCCDA Tech Essentials**
 
 ---
 
 ## 🛠️ Engineering Tools & Technologies
 
 ### Infrastructure as Code
+
 <p>
-<img src="https://skillicons.dev/icons?i=terraform,ansible"/>
+<img src="https://skillicons.dev/icons?i=terraform,ansible" alt="Terraform and Ansible"/>
 </p>
 
 ### Containers & Orchestration
+
 <p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker and Kubernetes"/>
 </p>
 
 ### CI/CD & Automation
+
 <p>
-<img src="https://skillicons.dev/icons?i=jenkins,githubactions"/>
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions" alt="Jenkins and GitHub Actions"/>
 </p>
 
 ### Programming & Scripting
+
 <p>
-<img src="https://skillicons.dev/icons?i=python,bash,powershell"/>
+<img src="https://skillicons.dev/icons?i=python,bash,powershell" alt="Python Bash PowerShell"/>
 </p>
 
 ### Operating Systems & Virtualization
+
 <p>
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows"/>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" alt="Linux Ubuntu Windows"/>
 </p>
 
 <p>
@@ -135,10 +143,12 @@ I enjoy turning infrastructure requirements into practical cloud solutions throu
 <img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,python" alt="AWS Docker Linux Bash Python"/>
 </p>
 
+<p>
 <img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
 <img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
 <img src="https://img.shields.io/badge/Systems_Manager-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+</p>
 
 Automated container infrastructure recovery using monitoring, event-driven automation and Systems Manager.
 
@@ -152,10 +162,12 @@ Automated container infrastructure recovery using monitoring, event-driven autom
 <img src="https://skillicons.dev/icons?i=azure,linux,nginx" alt="Azure Linux Nginx"/>
 </p>
 
+<p>
 <img src="https://img.shields.io/badge/Azure_Virtual_Machines-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Load_Balancer-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Health_Probes-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
+</p>
 
 Implemented a highly available web application using multiple virtual machines, Nginx and Azure Load Balancer health probes.
 
@@ -169,10 +181,12 @@ Implemented a highly available web application using multiple virtual machines, 
 <img src="https://skillicons.dev/icons?i=azure" alt="Microsoft Azure"/>
 </p>
 
+<p>
 <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/RBAC-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Azure_Policy-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Management_Groups-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+</p>
 
 Designed an enterprise cloud governance structure with centralized identity, access control, policy management and resource organization.
 
@@ -186,9 +200,11 @@ Designed an enterprise cloud governance structure with centralized identity, acc
 <img src="https://skillicons.dev/icons?i=linux,windows" alt="Linux Windows"/>
 </p>
 
+<p>
 <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white"/>
 <img src="https://img.shields.io/badge/vSphere-607078?style=flat-square&logo=vmware&logoColor=white"/>
 <img src="https://img.shields.io/badge/ESXi-607078?style=flat-square&logo=vmware&logoColor=white"/>
+</p>
 
 Designed a disaster recovery and business continuity plan for a virtualized company infrastructure.
 
@@ -201,30 +217,38 @@ Designed a disaster recovery and business continuity plan for a virtualized comp
 ### Professional Certifications
 
 <p>
-<img src="https://img.shields.io/badge/AWS-Certified_Solutions_Architect_--_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/AWS-Certified_Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Solutions Architect Associate"/>
 </p>
 
 **AWS Certified Solutions Architect – Associate**
 
-Amazon Web Services
-
 <p>
-<img src="https://img.shields.io/badge/Huawei-HCCDA_Tech_Essentials-C8102E?style=for-the-badge&logo=huawei&logoColor=white"/>
+<img src="https://img.shields.io/badge/HUAWEI-HCCDA_Tech_Essentials-C8102E?style=for-the-badge&logo=huawei&logoColor=white" alt="Huawei HCCDA Tech Essentials"/>
 </p>
 
 **Huawei Certified ICT Associate (HCCDA) – Tech Essentials**
 
-Huawei Cloud
-
 ### Certification Preparation
 
 <p>
-<img src="https://img.shields.io/badge/Microsoft_Azure-AZ--104_Administrator-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft-Azure_Administrator_AZ--104-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure AZ-104"/>
 </p>
 
 **Microsoft Certified: Azure Administrator Associate (AZ-104)**
 
-Currently preparing for the Azure Administrator certification.
+Currently preparing for the certification examination.
+
+---
+
+## 📚 Cloud & Computing Coursework
+
+- Cloud Computing
+- Operating Systems
+- Computer Networks
+- Virtualization
+- Database Management Systems
+- Information Security
+- Software Engineering
 
 ---
 
