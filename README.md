@@ -3,11 +3,11 @@
 
 <h1><strong>SHAHEEN SARDAR</strong></h1>
 
-<h3>Cloud Engineer</h3>
+<h1><strong>CLOUD ENGINEER</strong></h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=AWS+Cloud+Engineering;Designing+Secure+%26+Scalable+Infrastructure;Building+Highly+Available+Cloud+Solutions;Cloud+Infrastructure+%26+Automation" alt="Cloud Engineering"/>
+<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=23&pause=1200&color=FF9900&center=true&vCenter=true&width=850&lines=AWS+Cloud+Infrastructure;Cloud+Architecture+%26+Automation;Secure+%26+Scalable+Cloud+Solutions;Highly+Available+Infrastructure" alt="Cloud Engineering"/>
 
-**Designing, building and automating secure, scalable and resilient cloud infrastructure.**
+<p><strong>Designing, Building & Automating Reliable Cloud Infrastructure</strong></p>
 
 </div>
 
