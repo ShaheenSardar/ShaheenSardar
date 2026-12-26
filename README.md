@@ -1,11 +1,11 @@
 
 <div align="center">
 
-# SHAHEEN SARDAR
+<h1><strong>SHAHEEN SARDAR</strong></h1>
 
-### Cloud Engineer | Cloud Solutions Architect
+<h3>Cloud Engineer</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=AWS+Cloud+Solutions+Architecture;Designing+Secure+%26+Scalable+Infrastructure;Building+Highly+Available+Cloud+Solutions;Cloud+Infrastructure+%26+Automation" alt="Cloud Engineering"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=AWS+Cloud+Engineering;Designing+Secure+%26+Scalable+Infrastructure;Building+Highly+Available+Cloud+Solutions;Cloud+Infrastructure+%26+Automation" alt="Cloud Engineering"/>
 
 **Designing, building and automating secure, scalable and resilient cloud infrastructure.**
 
@@ -17,7 +17,7 @@
 
 <img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" alt="Girl working on a laptop"/>
 
-I'm a **Cloud Engineer and aspiring Cloud Solutions Architect**, focused on designing and implementing reliable cloud infrastructure, with **Amazon Web Services (AWS) as my primary cloud platform**.
+I'm a **Cloud Engineer** focused on designing and implementing reliable cloud infrastructure, with **Amazon Web Services (AWS) as my primary cloud platform**.
 
 My interests include **cloud architecture, networking, compute, storage, identity and access management, infrastructure automation, high availability and disaster recovery**.
 
@@ -35,7 +35,7 @@ I enjoy turning infrastructure requirements into practical cloud solutions throu
 
 ## ☁️ Cloud Platforms & Technologies
 
-### 🟠 Amazon Web Services (AWS) — Primary Cloud
+### 🟠 Amazon Web Services (AWS)
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=aws" height="65" alt="AWS"/>
@@ -212,9 +212,7 @@ Designed a disaster recovery and business continuity plan for a virtualized comp
 
 ---
 
-## 🏅 Certifications & Professional Development
-
-### Professional Certifications
+## 🏅 Professional Certifications
 
 <p>
 <img src="https://img.shields.io/badge/AWS-Certified_Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Solutions Architect Associate"/>
@@ -223,20 +221,16 @@ Designed a disaster recovery and business continuity plan for a virtualized comp
 **AWS Certified Solutions Architect – Associate**
 
 <p>
-<img src="https://img.shields.io/badge/HUAWEI-HCCDA_Tech_Essentials-C8102E?style=for-the-badge&logo=huawei&logoColor=white" alt="Huawei HCCDA Tech Essentials"/>
-</p>
-
-**Huawei Certified ICT Associate (HCCDA) – Tech Essentials**
-
-### Certification Preparation
-
-<p>
-<img src="https://img.shields.io/badge/Microsoft-Azure_Administrator_AZ--104-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure AZ-104"/>
+<img src="https://img.shields.io/badge/Microsoft-Certified_Azure_Administrator_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Certified Azure Administrator Associate"/>
 </p>
 
 **Microsoft Certified: Azure Administrator Associate (AZ-104)**
 
-Currently preparing for the certification examination.
+<p>
+<img src="https://img.shields.io/badge/HUAWEI-HCCDA_Tech_Essentials-C8102E?style=for-the-badge&logo=huawei&logoColor=white" alt="Huawei HCCDA Tech Essentials"/>
+</p>
+
+**Huawei Certified ICT Associate (HCCDA) – Tech Essentials**
 
 ---
 
