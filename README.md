@@ -3,14 +3,11 @@
 
 <h1><strong>SHAHEEN SARDAR</strong></h1>
 
-<h3>Cloud Engineer | Cloud Solutions Architecture | Cloud DevOps Engineering</h3>
+<h3>Cloud Engineer | Cloud Solutions Architect</h3>
 
-<img
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Designing+Secure+%26+Scalable+Cloud+Architectures;Building+Reliable+AWS+Infrastructure;Engineering+Solutions+with+Microsoft+Azure;Exploring+Huawei+Cloud+Technologies;Automating+Infrastructure+%26+Cloud+Operations"
-alt="Animated Cloud Engineer headline"
-/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=AWS+Cloud+Solutions+Architecture;Designing+Secure+%26+Scalable+Infrastructure;Building+Highly+Available+Cloud+Solutions;Cloud+Infrastructure+%26+Automation;Engineering+Reliable+Cloud+Environments" alt="Animated Cloud Engineering headline"/>
 
-<p><strong>Designing, building and automating reliable cloud infrastructure.</strong></p>
+<p><strong>Designing, building and automating secure, scalable and resilient cloud infrastructure.</strong></p>
 
 </div>
 
@@ -18,165 +15,127 @@ alt="Animated Cloud Engineer headline"
 
 ## 👩‍💻 About Me
 
-I'm a **Cloud Engineer** passionate about designing and managing *secure, scalable and highly available infrastructure*.
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" alt="Girl working on a laptop"/>
 
-I work across **AWS, Microsoft Azure and Huawei Cloud**, along with Linux systems, virtualization and automation. My approach is practical: **build it, test it, troubleshoot it and improve it.**
+I'm a **Cloud Engineer and aspiring Cloud Solutions Architect**, focused on designing and implementing reliable cloud infrastructure, with **Amazon Web Services (AWS) as my primary cloud platform**.
 
-My focus is on developing production-oriented cloud solutions, automating infrastructure operations and continuously expanding my knowledge of modern cloud technologies.
+My interests include **cloud architecture, networking, compute, storage, identity and access management, infrastructure automation, high availability and disaster recovery**.
+
+I enjoy turning infrastructure requirements into practical cloud solutions through hands-on implementation, testing, monitoring and continuous improvement.
+
+<br clear="right"/>
 
 <div align="center">
 
-**Architect → Build → Automate → Observe → Recover → Improve**
+**Architect → Design → Build → Automate → Monitor → Improve**
 
 </div>
 
 ---
 
-## ☁️ Cloud Platforms & Services
+## ☁️ Primary Cloud Platform — AWS
 
-### Amazon Web Services (AWS)
+<div align="center">
 
-<p align="left">
-<a href="https://aws.amazon.com/" title="Amazon Web Services">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="75" height="65" alt="AWS"/>
+<a href="https://aws.amazon.com/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="150" alt="Amazon Web Services"/>
 </a>
-</p>
 
-**Compute & Scaling**
+### Amazon Web Services
 
-<p>
-<img src="https://img.shields.io/badge/Amazon%20EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/Auto%20Scaling-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Elastic%20Load%20Balancing-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-</p>
+**Cloud Infrastructure | Architecture | Automation | Reliability**
 
-**Networking**
+</div>
+
+### Compute & Scaling
 
 <p>
-<img src="https://img.shields.io/badge/Amazon%20VPC-8C4FFF?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Subnets-8C4FFF?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Route%20Tables-8C4FFF?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Internet%20Gateway-8C4FFF?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="Amazon EC2"/>
+<img src="https://img.shields.io/badge/Auto%20Scaling-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Auto Scaling"/>
+<img src="https://img.shields.io/badge/Elastic%20Load%20Balancing-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Elastic Load Balancing"/>
 </p>
 
-**Storage & Databases**
+### Networking
 
 <p>
-<img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20VPC-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon VPC"/>
+<img src="https://img.shields.io/badge/Subnets-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Subnets"/>
+<img src="https://img.shields.io/badge/Route%20Tables-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Route Tables"/>
+<img src="https://img.shields.io/badge/Internet%20Gateway-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Internet Gateway"/>
+<img src="https://img.shields.io/badge/Security%20Groups-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Security Groups"/>
 </p>
 
-**Identity & Security**
+### Storage & Databases
 
 <p>
-<img src="https://img.shields.io/badge/AWS%20IAM-DD344C?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/IAM%20Roles%20%26%20Policies-DD344C?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3"/>
+<img src="https://img.shields.io/badge/Amazon%20RDS-527FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon RDS"/>
 </p>
 
-**Monitoring & Automation**
+### Identity & Security
 
 <p>
-<img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
-<img src="https://img.shields.io/badge/Systems%20Manager-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20IAM-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS IAM"/>
+<img src="https://img.shields.io/badge/IAM%20Roles%20%26%20Policies-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white" alt="IAM Roles and Policies"/>
+</p>
+
+### Monitoring & Automation
+
+<p>
+<img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" alt="Amazon CloudWatch"/>
+<img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" alt="AWS Lambda"/>
+<img src="https://img.shields.io/badge/Systems%20Manager-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Systems Manager"/>
 </p>
 
 ---
 
-### Microsoft Azure
-
-<p align="left">
-<a href="https://azure.microsoft.com/" title="Microsoft Azure">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="65" height="65" alt="Microsoft Azure"/>
-</a>
-</p>
-
-**Compute**
+## 🏗️ Cloud Solutions Architecture
 
 <p>
-<img src="https://img.shields.io/badge/Azure%20Virtual%20Machines-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=aws,azure,terraform,linux,docker" alt="Cloud architecture technologies"/>
 </p>
 
-**Networking**
-
-<p>
-<img src="https://img.shields.io/badge/Virtual%20Network-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure%20Load%20Balancer-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Health%20Probes-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Network%20Security%20Groups-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-</p>
-
-**Identity & Governance**
-
-<p>
-<img src="https://img.shields.io/badge/Microsoft%20Entra%20ID-6264A7?style=flat-square&logo=microsoftentra&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure%20RBAC-6264A7?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure%20Policy-6264A7?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Management%20Groups-6264A7?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Resource%20Locks-6264A7?style=flat-square&logo=microsoftazure&logoColor=white"/>
-</p>
-
-**Monitoring & Cost Management**
-
-<p>
-<img src="https://img.shields.io/badge/Azure%20Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cost%20Management-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-</p>
+- **Cloud Architecture:** Designing secure, scalable and resilient cloud environments.
+- **Networking:** VPC design, subnetting, routing, gateways and network security.
+- **Compute:** EC2, virtual machines, load balancing and Auto Scaling.
+- **Storage:** S3, storage architecture and backup strategies.
+- **Databases:** Amazon RDS and managed database concepts.
+- **Identity & Security:** IAM, roles, policies and least-privilege access.
+- **High Availability:** Load balancing, health checks and fault tolerance.
+- **Disaster Recovery:** Backup, recovery planning and infrastructure resilience.
+- **Cost Optimization:** Resource utilization, cost visibility and efficient architecture.
 
 ---
 
-### Huawei Cloud
-
-<p align="left">
-<a href="https://www.huaweicloud.com/" title="Huawei Cloud">
-<img src="https://www.vectorlogo.zone/logos/huaweicloud/huaweicloud-icon.svg" width="65" height="65" alt="Huawei Cloud"/>
-</a>
-</p>
-
-**Cloud Technologies**
-
-<p>
-<img src="https://img.shields.io/badge/Huawei%20Cloud-C7000B?style=flat-square&logo=huawei&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloud%20Fundamentals-C7000B?style=flat-square&logo=huawei&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloud%20Networking-C7000B?style=flat-square&logo=huawei&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloud%20Infrastructure-C7000B?style=flat-square&logo=huawei&logoColor=white"/>
-</p>
-
-**Certification**
-
-Huawei Certified ICT Associate — HCCDA Tech Essentials
-
----
-
-## 🧰 DevOps & Infrastructure Technologies
+## ⚙️ Cloud Infrastructure & DevOps Tools
 
 ### Infrastructure as Code
 
 <p>
 <a href="https://developer.hashicorp.com/terraform">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="50" alt="Terraform"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="55" alt="Terraform"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://www.ansible.com/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" width="50" alt="Ansible"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" width="55" alt="Ansible"/>
 </a>
 </p>
 
-Terraform · Ansible · Infrastructure as Code · Infrastructure Automation
+Terraform · Ansible · Infrastructure as Code · Automation
 
 ### Containers & Orchestration
 
 <p>
 <a href="https://www.docker.com/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" alt="Docker"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" alt="Docker"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://kubernetes.io/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="50" alt="Kubernetes"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="55" alt="Kubernetes"/>
 </a>
 </p>
 
-Docker · Kubernetes · Containerization · Container Troubleshooting
+Docker · Kubernetes · Containerization
 
 ### CI/CD & Version Control
 
@@ -200,102 +159,51 @@ Docker · Kubernetes · Containerization · Container Troubleshooting
 
 Jenkins · GitHub Actions · Git · GitHub · CI/CD
 
-### Operating Systems & Scripting
+### Linux & Scripting
 
 <p>
-<a href="https://www.linux.org/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" alt="Linux"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://ubuntu.com/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" width="48" alt="Ubuntu"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.gnu.org/software/bash/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="48" alt="Bash"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.python.org/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" alt="Python"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://learn.microsoft.com/powershell/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="48" alt="PowerShell"/>
-</a>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,python,powershell" alt="Linux and scripting tools"/>
 </p>
 
-Linux · Ubuntu · Windows · Bash · Python · PowerShell
+Linux · Ubuntu · Bash · Python · PowerShell
 
 ### Virtualization & Web Infrastructure
 
 <p>
-<a href="https://www.vmware.com/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vmware/vmware-original.svg" width="50" alt="VMware"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://nginx.org/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="50" alt="Nginx"/>
+<img src="https://skillicons.dev/icons?i=vmware,nginx" alt="VMware and Nginx"/>
+</p>
+
+VMware vSphere · ESXi · Hyper-V · Nginx
+
+---
+
+## 🌐 Additional Cloud Platforms
+
+### Microsoft Azure
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure" alt="Microsoft Azure"/>
+</p>
+
+Azure Virtual Machines · Virtual Networks · Load Balancer · Network Security Groups · Microsoft Entra ID · RBAC · Azure Policy · Management Groups · Azure Monitor · Cost Management
+
+### Huawei Cloud
+
+<p>
+<a href="https://www.huaweicloud.com/">
+<img src="https://www.vectorlogo.zone/logos/huaweicloud/huaweicloud-icon.svg" width="55" alt="Huawei Cloud"/>
 </a>
 </p>
 
-VMware vSphere · ESXi · vCenter · Hyper-V · Nginx · Load Balancing
+Huawei Cloud Fundamentals · Cloud Infrastructure · Cloud Networking · HCCDA Tech Essentials
 
 ---
 
-## 🚀 What I Do
+## 🚀 Featured Engineering Projects
 
-- ☁️ Design secure, scalable and highly available cloud architectures.
-- 🌐 Build cloud networking with VPCs, VNets, subnets, routing and security controls.
-- 🏗️ Provision infrastructure using Terraform and Infrastructure as Code.
-- 🐳 Deploy and manage containerized workloads with Docker and Kubernetes.
-- 🔁 Build CI/CD workflows with Jenkins and GitHub Actions.
-- 🐧 Administer and troubleshoot Linux infrastructure.
-- 📊 Implement monitoring, logging and operational visibility.
-- ⚙️ Automate repetitive infrastructure and operational tasks.
-- ♻️ Design disaster recovery and automated recovery workflows.
-- 🔬 Evaluate cloud reliability through practical experiments.
+### ♻️ AWS Self-Healing Docker Applications
 
----
-
-## 🎯 Core Engineering Focus
-
-### ☁️ Cloud Solutions Architecture
-
-`AWS Architecture` · `Azure Architecture` · `Huawei Cloud`
-
-`VPC & Networking` · `Compute` · `Storage` · `Databases`
-
-`IAM & Security` · `Load Balancing` · `Auto Scaling`
-
-`High Availability` · `Backup & Disaster Recovery`
-
-### ⚙️ Cloud DevOps Engineering
-
-`Infrastructure as Code` · `Terraform` · `Ansible`
-
-`Docker` · `Kubernetes`
-
-`Jenkins` · `GitHub Actions` · `CI/CD`
-
-`Linux` · `Bash` · `Python` · `PowerShell`
-
-`Monitoring` · `Automation` · `Troubleshooting`
-
-### ♻️ Cloud Reliability Engineering
-
-`Failure Detection` · `Monitoring` · `Automated Recovery`
-
-`High Availability` · `Disaster Recovery`
-
-`Infrastructure Resilience` · `Recovery Automation`
-
----
-
-## 🚀 Featured Engineering Work
-
-### ♻️ AWS Container Self-Healing
-
-Automated failure detection and recovery for Dockerized workloads running on Amazon EC2.
+Automated failure detection and recovery for containerized workloads running on Amazon EC2.
 
 **Technologies**
 
@@ -303,16 +211,14 @@ Automated failure detection and recovery for Dockerized workloads running on Ama
 <img src="https://skillicons.dev/icons?i=aws,docker,linux,python,bash" alt="AWS Docker Linux Python Bash"/>
 </p>
 
-**AWS Services**
-
-`EC2` · `CloudWatch` · `Lambda` · `Systems Manager`
+**AWS Services:** EC2 · CloudWatch · Lambda · Systems Manager
 
 - Implemented automated failure detection and recovery.
-- Integrated CloudWatch monitoring with automated recovery workflows.
+- Integrated CloudWatch monitoring with recovery workflows.
 - Conducted 60 recovery trials.
 - Reduced average recovery time from approximately 288 seconds to 106 seconds.
 
-[View Repository](https://github.com/ShaheenSardar/aws-container-self-healing)
+[View Project Repository](https://github.com/ShaheenSardar/aws-container-self-healing)
 
 ---
 
@@ -326,19 +232,15 @@ Designed a highly available web application using two Ubuntu virtual machines be
 <img src="https://skillicons.dev/icons?i=azure,linux,ubuntu,nginx" alt="Azure Linux Ubuntu Nginx"/>
 </p>
 
-**Azure Services**
-
-`Virtual Machines` · `Virtual Network` · `Load Balancer`
-
-`Backend Pool` · `Health Probes` · `Network Security Groups`
+**Azure Services:** Virtual Machines · Virtual Network · Load Balancer · Backend Pool · Health Probes · Network Security Groups
 
 - Deployed two Ubuntu web servers.
 - Configured Nginx on both servers.
-- Configured Azure Load Balancer and backend pool.
+- Configured Azure Load Balancer.
 - Implemented health probes.
 - Tested backend failure and traffic failover.
 
-[View Repository](https://github.com/ShaheenSardar/azure-high-availability-web-app)
+[View Project Repository](https://github.com/ShaheenSardar/azure-high-availability-web-app)
 
 ---
 
@@ -352,24 +254,20 @@ Designed an enterprise cloud governance platform using Microsoft Azure identity 
 <img src="https://skillicons.dev/icons?i=azure" alt="Microsoft Azure"/>
 </p>
 
-**Azure Services**
-
-`Microsoft Entra ID` · `RBAC` · `Management Groups`
-
-`Azure Policy` · `Resource Locks` · `Tags` · `Cost Management`
+**Azure Services:** Microsoft Entra ID · RBAC · Management Groups · Azure Policy · Resource Locks · Tags · Cost Management
 
 - Organized enterprise resource management.
 - Configured role-based access control.
 - Applied governance policies.
 - Implemented resource tagging and management controls.
 
-[View Repository](https://github.com/ShaheenSardar/azure-enterprise-governance-platform)
+[View Project Repository](https://github.com/ShaheenSardar/azure-enterprise-governance-platform)
 
 ---
 
 ### ♻️ VMware Disaster Recovery & Business Continuity
 
-Virtualization and infrastructure recovery project focused on disaster recovery and business continuity planning.
+VMware-based infrastructure project focused on disaster recovery and business continuity planning.
 
 **Technologies**
 
@@ -377,74 +275,41 @@ Virtualization and infrastructure recovery project focused on disaster recovery 
 <img src="https://skillicons.dev/icons?i=linux" alt="Linux"/>
 </p>
 
-**Infrastructure**
+VMware vSphere · ESXi · Virtual Machines · Recovery Planning
 
-`VMware vSphere` · `ESXi` · `Virtual Machines`
-
-`Disaster Recovery` · `Business Continuity`
-
-- Designed a VMware-based virtualized environment.
-- Worked on recovery procedures.
-- Evaluated infrastructure recovery requirements.
-- Documented disaster recovery and business continuity planning.
-
-[View Repository](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)
+[View Project Repository](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)
 
 ---
 
-## 🔬 Cloud Infrastructure Research
-
-My research interests connect **Cloud Architecture, DevOps Automation and Reliability Engineering**.
-
-### 🧪 Automated Failure Detection
-
-Understanding how cloud workloads behave when applications, containers or infrastructure components fail.
-
-### ♻️ Self-Healing Infrastructure
-
-Designing automated workflows that detect failures and restore services with minimal manual intervention.
-
-### 🛡️ Disaster Recovery
-
-Exploring backup, restoration, infrastructure recreation, recovery time and resilient architecture.
-
-### 📊 Reliability Evaluation
-
-Using controlled experiments, monitoring data and repeated trials to evaluate infrastructure behavior.
-
-### ⚙️ Recovery Automation
-
-Using cloud-native services and Infrastructure as Code to make infrastructure recovery reproducible.
-
-<div align="center">
-
-**Build → Inject Failure → Observe → Measure → Recover → Improve**
-
-</div>
-
----
-
-## 📍 Current Focus
-
-<div align="center">
+## 🎯 Core Engineering Focus
 
 ### ☁️ Cloud Solutions Architecture
 
-Secure · Scalable · Highly Available · Resilient
+`AWS Architecture` · `VPC Design` · `Networking`
 
-### ⚙️ Cloud DevOps Engineering
+`Compute` · `Storage` · `Databases` · `IAM`
 
-Infrastructure as Code · CI/CD · Containers · Automation
+`Load Balancing` · `Auto Scaling` · `High Availability`
 
-### 🏗️ Infrastructure Automation
+`Disaster Recovery` · `Cost Optimization`
 
-Terraform · Bash · Python · GitHub Actions
+### ⚙️ Cloud Infrastructure Engineering
 
-### ♻️ Cloud Reliability
+`Terraform` · `Infrastructure as Code`
 
-Monitoring · Self-Healing · Disaster Recovery · Recovery Automation
+`Linux Administration` · `Bash` · `Python`
 
-</div>
+`Docker` · `Kubernetes` · `CI/CD`
+
+`Monitoring` · `Automation` · `Troubleshooting`
+
+### 🛡️ Cloud Reliability
+
+`Failure Detection` · `Automated Recovery`
+
+`Monitoring` · `Backup & Recovery`
+
+`Resilient Infrastructure` · `High Availability`
 
 ---
 
@@ -458,7 +323,7 @@ Monitoring · Self-Healing · Disaster Recovery · Recovery Automation
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ShaheenSardar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=ShaheenSardar&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
@@ -478,7 +343,7 @@ Monitoring · Self-Healing · Disaster Recovery · Recovery Automation
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShaheenSardar&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShaheenSardar&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph"/>
 
 </div>
 
@@ -502,9 +367,9 @@ Monitoring · Self-Healing · Disaster Recovery · Recovery Automation
 
 <div align="center">
 
-### ☁️ Architect · ⚙️ Automate · 📊 Observe · ♻️ Recover
+### ☁️ Architect · 🏗️ Build · ⚙️ Automate · 📊 Monitor · ♻️ Improve
 
-**Engineering resilient cloud infrastructure from architecture to operations.**
+**Engineering secure, scalable and resilient cloud infrastructure.**
 
 <img src="https://komarev.com/ghpvc/?username=ShaheenSardar&label=Profile%20Views&color=38BDF8&style=flat" alt="Profile views"/>
 
