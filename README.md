@@ -1,15 +1,24 @@
-<p align="center"><img src="banner.svg" alt="Shaheen Sardar, Cloud Engineer: AWS, Azure, Huawei Cloud" width="100%"></p>
-
-<h1 align="center"><b>SHAHEEN SARDAR</b></h1>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=46&duration=2500&pause=4000&color=E879F9&center=true&vCenter=true&width=750&height=70&lines=SHAHEEN+SARDAR" alt="Shaheen Sardar"></p>
 <h3 align="center"><b>☁️ Cloud Engineer | AWS • Microsoft Azure • Huawei Cloud</b></h3>
 
 <p align="center">
-<a href="#about"><img src="https://img.shields.io/badge/About-1e3a8a?style=for-the-badge" alt="About"></a>
-<a href="#projects"><img src="https://img.shields.io/badge/Projects-1e3a8a?style=for-the-badge" alt="Projects"></a>
-<a href="#certifications"><img src="https://img.shields.io/badge/Certifications-1e3a8a?style=for-the-badge" alt="Certifications"></a>
-<a href="#courses"><img src="https://img.shields.io/badge/Courses-1e3a8a?style=for-the-badge" alt="Courses"></a>
-<a href="#skills"><img src="https://img.shields.io/badge/Skills-1e3a8a?style=for-the-badge" alt="Skills"></a>
-<a href="#experience"><img src="https://img.shields.io/badge/Experience-1e3a8a?style=for-the-badge" alt="Experience"></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/AWS-Solutions_Architect-FF9900?style=for-the-badge" alt="AWS Solutions Architect Associate"></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/Azure-AZ--104-0078D4?style=for-the-badge" alt="Azure AZ-104"></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/Huawei-HCCDA-C7000B?style=for-the-badge" alt="Huawei HCCDA"></a>
+</p>
+<p align="center">
+<a href="https://www.linkedin.com/in/imshaheensardar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:imshaheensardar.it@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge" alt="Email"></a>
+<a href="https://github.com/ShaheenSardar"><img src="https://img.shields.io/badge/GitHub-ShaheenSardar-6e40c9?style=for-the-badge" alt="GitHub"></a>
+</p>
+
+<p align="center">
+<a href="#about"><img src="https://img.shields.io/badge/About-7c3aed?style=for-the-badge" alt="About"></a>
+<a href="#projects"><img src="https://img.shields.io/badge/Projects-db2777?style=for-the-badge" alt="Projects"></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/Certifications-d97706?style=for-the-badge" alt="Certifications"></a>
+<a href="#courses"><img src="https://img.shields.io/badge/Courses-059669?style=for-the-badge" alt="Courses"></a>
+<a href="#skills"><img src="https://img.shields.io/badge/Skills-0891b2?style=for-the-badge" alt="Skills"></a>
+<a href="#experience"><img src="https://img.shields.io/badge/Experience-dc2626?style=for-the-badge" alt="Experience"></a>
 </p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Cloud+Engineer;Secure+and+Reliable+Cloud+Infrastructure;AWS+%7C+Azure+%7C+Huawei+Certified" alt="Cloud Engineer"></p>
@@ -30,7 +39,6 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="" width="100%"></p>
 
 <a name="projects"></a>
 
@@ -94,15 +102,15 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 ## 📚 Courses and Training
 
 <details open>
-<summary><b>▶ Click to show or hide my courses</b></summary>
+<summary><b>View courses and training</b></summary>
 
-- ➤ 🖥️ VMware VCP-DCV (Data Center Virtualization) training
-- ➤ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS"> AWS Cloud Technical Essentials and AWS Fundamentals Specialization (Coursera)
-- ➤ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="22" height="22" alt="Linux"> Learning Linux for LFCA (LearnQuest, Coursera)
-- ➤ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" alt="DevOps"> DevOps Prerequisite (KodeKloud)
-- ➤ 🤖 Prompt Engineering Specialization (Vanderbilt University, Coursera)
-- ➤ 🛠️ CompTIA A+ Core 1 (Coursera)
-- ➤ 🔧 Google Technical Support Fundamentals (Coursera)
+- 🖥️ VMware VCP-DCV (Data Center Virtualization) training
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS"> AWS Cloud Technical Essentials and AWS Fundamentals Specialization (Coursera)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="22" height="22" alt="Linux"> Learning Linux for LFCA (LearnQuest, Coursera)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" alt="DevOps"> DevOps Prerequisite (KodeKloud)
+- 🤖 Prompt Engineering Specialization (Vanderbilt University, Coursera)
+- 🛠️ CompTIA A+ Core 1 (Coursera)
+- 🔧 Google Technical Support Fundamentals (Coursera)
 
 </details>
 
