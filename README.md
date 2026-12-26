@@ -1,149 +1,258 @@
-<h1 align="center"><b>SHAHEEN SARDAR</b></h1>
-<h3 align="center"><b>☁️ Cloud Engineer | AWS • Microsoft Azure • Huawei Cloud</b></h3>
 
-<p align="center"><a href="https://www.linkedin.com/in/imshaheensardar">LinkedIn</a> &nbsp;|&nbsp; <a href="mailto:imshaheensardar.it@gmail.com">Email</a> &nbsp;|&nbsp; <a href="https://github.com/ShaheenSardar">GitHub</a></p>
-<p align="center"><a href="#about">About</a> &nbsp;|&nbsp; <a href="#projects">Projects</a> &nbsp;|&nbsp; <a href="#certifications">Certifications</a> &nbsp;|&nbsp; <a href="#courses">Courses</a> &nbsp;|&nbsp; <a href="#skills">Skills</a> &nbsp;|&nbsp; <a href="#experience">Experience</a></p>
+<div align="center">
 
+# SHAHEEN SARDAR
 
+### CLOUD ENGINEER | AWS · MICROSOFT AZURE · HUAWEI CLOUD
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Cloud+Engineer;Secure+and+Reliable+Cloud+Infrastructure;AWS+%7C+Azure+%7C+Huawei+Certified" alt="Cloud Engineer"></p>
+**Building secure, scalable, highly available cloud infrastructure.**
 
-<a name="about"></a>
+<br/>
 
-## 👩‍💻 About Me
+<a href="https://www.linkedin.com/in/imshaheensardar">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:imshaheensardar.it@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/ShaheenSardar">
+  <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" alt="Woman working on a laptop">
+<br/><br/>
 
-I am a **Cloud Engineer** focused on designing, deploying and operating **secure, highly available and cost-efficient cloud infrastructure**. My expertise spans **AWS, Microsoft Azure, Huawei Cloud, Linux administration and VMware virtualization**, with practical strength in **monitoring, automation, incident resolution and disaster recovery**. I document my work clearly and have mentored **200+ students** in cloud and IT.
+<img src="https://img.shields.io/badge/AWS-Cloud_Architecture-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft_Azure-Cloud_Infrastructure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/Huawei_Cloud-Cloud_Services-CF0A2C?style=flat-square&logo=huawei&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-System_Administration-FCC624?style=flat-square&logo=linux&logoColor=black" />
 
-- 📍 Peshawar, Pakistan
-- 📧 [imshaheensardar.it@gmail.com](mailto:imshaheensardar.it@gmail.com)
-- 💼 [linkedin.com/in/imshaheensardar](https://www.linkedin.com/in/imshaheensardar)
+</div>
 
-<br clear="right">
+---
 
-<p align="center"><img src="divider.svg" alt="" width="100%"></p>
+## ABOUT
 
+Cloud Engineer focused on designing, deploying and operating **secure, highly available and cost-efficient cloud infrastructure**.
 
-<a name="projects"></a>
+My technical experience spans AWS, Microsoft Azure, Huawei Cloud, Linux administration and VMware virtualization.
 
-## 🚀 Featured Projects
+I enjoy solving infrastructure challenges through automation, monitoring, troubleshooting and disaster recovery. My approach combines practical engineering, structured documentation and continuous improvement.
 
-### ♻️ [Self-Healing Docker Applications on AWS](https://github.com/ShaheenSardar/aws-container-self-healing)
-*Linux · Docker · Bash · CloudWatch · Lambda · Systems Manager*
+**Location:** Peshawar, Pakistan  
+**Focus:** Cloud Engineering · Infrastructure · DevOps · Automation  
+**Education:** BS Information Technology · CGPA 3.66/4.00
 
-<p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=aws,docker,linux,bash" height="36" alt="aws,docker,linux,bash"></p>
+---
 
-**[View project →](https://github.com/ShaheenSardar/aws-container-self-healing)**
-- Built automated failure detection and container recovery, tested in 60 trials
-- Cut mean recovery from about 288 seconds to 106 seconds, **63.18% faster**
+## FEATURED PROJECTS
 
-### 🖥️ [VMware Disaster Recovery and Business Continuity](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)
-*Final Year Project · vSphere · ESXi*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=linux" height="36" alt="linux"></p>
+### AWS Self-Healing Applications
 
-**[View project →](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)**
-- Independently built a VMware environment that recovers from failure
-- Tested recovery times and wrote the recovery and continuity plan
+**Infrastructure Automation & Recovery**
 
-### 🌐 Highly Available AWS Web Network
-*VPC · Application Load Balancer · Auto Scaling · RDS · CloudWatch*
+Automated container failure detection and recovery using AWS monitoring and automation services.
 
-<p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=aws,linux" height="36" alt="aws,linux"></p>
-- Designed a segmented network with load-balanced EC2 servers and Multi-AZ RDS
-- Configured alerts and documented the build so it can be repeated
+- 60 recovery test trials
+- 63.18% faster recovery
+- Reduced recovery time from approximately 288s to 106s
 
-### ⚖️ [Azure High Availability Web App](https://github.com/ShaheenSardar/azure-high-availability-web-app)
-*Ubuntu · Nginx · Azure Load Balancer*
+**Technologies**
 
-<p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=azure,ubuntu,nginx" height="36" alt="azure,ubuntu,nginx"></p>
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,bash" height="32"/>
 
-**[View project →](https://github.com/ShaheenSardar/azure-high-availability-web-app)**
-- Two web servers with health probes and failover testing
+[View Repository →](https://github.com/ShaheenSardar/aws-container-self-healing)
 
-<p align="center"><img src="divider.svg" alt="" width="100%"></p>
+</td>
+<td width="50%" valign="top">
 
-<a name="certifications"></a>
+### VMware Disaster Recovery
 
-## 🏅 Certifications
+**Business Continuity & Virtualization**
 
-<h3 align="center">AWS Certified Solutions Architect – Associate</h3>
-<p align="center">Secure, resilient and cost-optimized AWS architecture</p>
+Designed and implemented a VMware-based disaster recovery environment as my final-year project.
 
-<h3 align="center">Microsoft Certified: Azure Administrator Associate (AZ-104)</h3>
-<p align="center">Identity, governance, storage, compute and virtual networks</p>
+- Built a virtualized infrastructure
+- Tested recovery procedures
+- Documented disaster recovery and business continuity plans
 
-<h3 align="center">Huawei HCCDA – Tech Essentials</h3>
-<p align="center">Core Huawei Cloud services</p>
+**Technologies**
 
-<a name="courses"></a>
+<img src="https://skillicons.dev/icons?i=linux" height="32"/>
 
-## 📚 Courses and Training
+[View Repository →](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)
 
-- VMware VCP-DCV (Data Center Virtualization) training
-- AWS Cloud Technical Essentials and AWS Fundamentals Specialization (Coursera)
-- Learning Linux for LFCA (LearnQuest, Coursera)
-- DevOps Prerequisite (KodeKloud)
-- Prompt Engineering Specialization (Vanderbilt University, Coursera)
-- CompTIA A+ Core 1 (Coursera)
-- Google Technical Support Fundamentals (Coursera)
+</td>
+</tr>
 
-<p align="center"><img src="divider.svg" alt="" width="100%"></p>
+<tr>
+<td width="50%" valign="top">
 
-## 🌟 Most Proud Of
-- **VMware recovery build:** a working disaster recovery setup, built independently
-- **63.18% faster recovery:** my self-healing pipeline on AWS
-- **Certified on three clouds:** AWS, Microsoft Azure and Huawei Cloud
+### AWS Highly Available Web Infrastructure
 
-## 💪 Strengths
-Troubleshooting · Problem Solving · Technical Documentation · Communication · Adaptability · Continuous Learning
+**Cloud Networking & Availability**
 
-<p align="center"><img src="divider.svg" alt="" width="100%"></p>
+Designed a multi-tier AWS architecture focused on availability and infrastructure resilience.
 
-<a name="skills"></a>
+- VPC network segmentation
+- Application Load Balancer
+- Auto Scaling and Multi-AZ RDS
+- CloudWatch monitoring
 
-## 🧰 Tools and Technical Skills
+**Technologies**
 
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="46" height="46" alt="AWS">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="46" height="46" alt="Azure">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="46" height="46" alt="Linux">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" width="46" height="46" alt="Ubuntu">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" width="46" height="46" alt="Windows">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="46" height="46" alt="Bash">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="46" height="46" alt="PowerShell">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="46" height="46" alt="Python">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="46" height="46" alt="Docker">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="46" height="46" alt="Kubernetes">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="46" height="46" alt="Terraform">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" width="46" height="46" alt="Jenkins">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="46" height="46" alt="GitHub Actions">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="46" height="46" alt="Git">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="46" height="46" alt="Nginx">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=aws,linux" height="32"/>
+
+</td>
+<td width="50%" valign="top">
+
+### Azure High Availability Web App
+
+**Load Balancing & Failover**
+
+Deployed two Ubuntu web servers behind an Azure Load Balancer.
+
+- Configured backend pool
+- Implemented health probes
+- Tested web server failure and traffic failover
+- Verified application availability
+
+**Technologies**
+
+<img src="https://skillicons.dev/icons?i=azure,ubuntu,nginx" height="32"/>
+
+[View Repository →](https://github.com/ShaheenSardar/azure-high-availability-web-app)
+
+</td>
+</tr>
+</table>
+
+---
+
+## TECHNICAL EXPERTISE
+
+### Cloud Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure" height="42"/>
 </p>
 
-- **Networking:** Cisco, LAN/WAN, VLANs, VPNs, Firewalls, TCP/IP, Subnetting, Routing, DNS, VPC/VNet Peering, NSGs, Network Watcher
-- **Systems and Virtualization:** Linux, Windows Server, Hyper-V, Bash, VMware vSphere, ESXi, vCenter (training), Docker
-- **Operations:** Monitoring, Incident Resolution, Root Cause Analysis, Backup and Recovery, SOPs, IT Support
-- **Cloud:** AWS, Microsoft Azure, Huawei Cloud, IAM, CloudWatch
+AWS · Microsoft Azure · Huawei Cloud · IAM · Cloud Networking · Monitoring · Governance · Cost Optimization
 
-<p align="center"><img src="divider.svg" alt="" width="100%"></p>
+### Infrastructure & Virtualization
 
-<a name="experience"></a>
+<p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,terraform" height="42"/>
+</p>
 
-## 💼 Experience
-- **Cloud Engineer**, DigiSync Technologies · Aug 2025 – Oct 2026 · Remote
-- **Network & Support Engineer**, TechKhwa · Sep 2024 – Oct 2026 · On-site
-- **Cloud Support Engineer (PSEB Apprenticeship)**, TechCentric Systems · Mar 2026 – Aug 2026 · Remote
-- **Cloud Trainer (NAVTTC)**, MetaPi · Sep 2025 – Oct 2026 · On-site
-- **Computer Science Instructor and IT Lab Support**, Ghazali Institute of Medical Sciences · Apr 2025 – Jun 2025
+Linux Administration · VMware vSphere · ESXi · Docker · Hyper-V · Virtual Networking
 
-## 🎓 Education
-**BS Information Technology**, The University of Agriculture, Peshawar · 2021 – 2025 · CGPA 3.66/4.00
+### Automation & DevOps
 
-**Languages:** English · Urdu · Pashto
+<p>
+<img src="https://skillicons.dev/icons?i=bash,python,git,github,githubactions,jenkins" height="42"/>
+</p>
 
-<p align="center"><img src="divider.svg" alt="" width="100%"></p>
+Bash · Python · Git · GitHub Actions · CI/CD · Infrastructure Automation
 
-<p align="center"><a href="https://www.linkedin.com/in/imshaheensardar"><b>LinkedIn</b></a> · <a href="mailto:imshaheensardar.it@gmail.com"><b>Email</b></a></p>
+### Networking & Operations
+
+TCP/IP · DNS · VLANs · VPNs · Subnetting · Routing · VPC/VNet · NSGs · Firewalls · Incident Management · Root Cause Analysis · Backup & Recovery
+
+---
+
+## CERTIFICATIONS
+
+<table>
+<tr>
+<td width="50%">
+
+**AWS Certified Solutions Architect – Associate**
+
+<img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+
+</td>
+<td width="50%">
+
+**Microsoft Certified: Azure Administrator Associate**
+
+<img src="https://img.shields.io/badge/Microsoft-AZ--104-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+**Huawei HCCDA – Tech Essentials**
+
+<img src="https://img.shields.io/badge/Huawei-HCCDA_Tech_Essentials-CF0A2C?style=flat-square&logo=huawei&logoColor=white"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## PROFESSIONAL EXPERIENCE
+
+| Position | Organization | Period |
+|---|---|---|
+| Cloud Engineer | DigiSync Technologies | Aug 2025 – Oct 2026 |
+| Network & Support Engineer | TechKhwa | Sep 2024 – Oct 2026 |
+| Cloud Support Engineer (PSEB Apprenticeship) | TechCentric Systems | Mar 2026 – Aug 2026 |
+| Cloud Trainer (NAVTTC) | MetaPi | Sep 2025 – Oct 2026 |
+| Computer Science Instructor & IT Lab Support | Ghazali Institute | Apr 2025 – Jun 2025 |
+
+---
+
+## EDUCATION
+
+**Bachelor of Science in Information Technology**
+
+The University of Agriculture, Peshawar
+
+2021 – 2025 | CGPA: 3.66/4.00
+
+---
+
+## PROFESSIONAL DEVELOPMENT
+
+- VMware VCP-DCV Training
+- AWS Cloud Technical Essentials
+- AWS Fundamentals Specialization
+- Linux / LFCA Preparation
+- DevOps Prerequisites – KodeKloud
+- Prompt Engineering Specialization – Vanderbilt University
+- CompTIA A+ Core 1
+- Google Technical Support Fundamentals
+
+---
+
+## CORE STRENGTHS
+
+Cloud Infrastructure Design · Troubleshooting · Technical Documentation · Problem Solving · Infrastructure Reliability · Automation · Communication · Continuous Learning
+
+---
+
+<div align="center">
+
+## LET'S CONNECT
+
+**Interested in cloud infrastructure, DevOps engineering and building reliable systems.**
+
+<a href="https://www.linkedin.com/in/imshaheensardar">
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:imshaheensardar.it@gmail.com">
+<img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>Building. Automating. Troubleshooting. Improving.</sub>
+
+</div>
