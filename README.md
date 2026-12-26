@@ -1,12 +1,15 @@
 <p align="center"><img src="banner.svg" alt="Shaheen Sardar, Cloud Engineer: AWS, Azure, Huawei Cloud" width="100%"></p>
 
+<h1 align="center"><b>SHAHEEN SARDAR</b></h1>
+<h3 align="center"><b>☁️ Cloud Engineer | AWS • Microsoft Azure • Huawei Cloud</b></h3>
+
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Cloud+Engineer;Secure+and+Reliable+Cloud+Infrastructure;AWS+%7C+Azure+%7C+Huawei+Certified" alt="Cloud Engineer"></p>
 
 ## 👩‍💻 About Me
 
 <img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" alt="Woman working on a laptop">
 
-I am **Shaheen Sardar**, a **Cloud Engineer** who builds **secure, reliable and cost-aware cloud environments** that can recover when something breaks. I work with **AWS, Microsoft Azure, Huawei Cloud, Linux and VMware**, and I have trained **200+ students** in cloud and IT.
+I am a **Cloud Engineer** focused on designing, deploying and operating **secure, highly available and cost-efficient cloud infrastructure**. My expertise spans **AWS, Microsoft Azure, Huawei Cloud, Linux administration and VMware virtualization**, with practical strength in **monitoring, automation, incident resolution and disaster recovery**. I document my work clearly and have mentored **200+ students** in cloud and IT.
 
 - 📍 Peshawar, Pakistan
 - 📧 [imshaheensardar.it@gmail.com](mailto:imshaheensardar.it@gmail.com)
@@ -22,40 +25,52 @@ I am **Shaheen Sardar**, a **Cloud Engineer** who builds **secure, reliable and 
 
 ### ♻️ [Self-Healing Docker Applications on AWS](https://github.com/ShaheenSardar/aws-container-self-healing)
 *Linux · Docker · Bash · CloudWatch · Lambda · Systems Manager*
+
+<p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=aws,docker,linux,bash" height="36" alt="aws,docker,linux,bash"></p>
 - Built automated failure detection and container recovery, tested in 60 trials
 - Cut mean recovery from about 288 seconds to 106 seconds, **63.18% faster**
 
 ### 🖥️ [VMware Disaster Recovery and Business Continuity](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)
 *Final Year Project · vSphere · ESXi*
+
+<p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=linux" height="36" alt="linux"></p>
 - Independently built a VMware environment that recovers from failure
 - Tested recovery times and wrote the recovery and continuity plan
 
 ### 🌐 Highly Available AWS Web Network
 *VPC · Application Load Balancer · Auto Scaling · RDS · CloudWatch*
+
+<p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=aws,linux" height="36" alt="aws,linux"></p>
 - Designed a segmented network with load-balanced EC2 servers and Multi-AZ RDS
 - Configured alerts and documented the build so it can be repeated
 
 ### ⚖️ [Azure High Availability Web App](https://github.com/ShaheenSardar/azure-high-availability-web-app)
 *Ubuntu · Nginx · Azure Load Balancer*
+
+<p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=azure,ubuntu,nginx" height="36" alt="azure,ubuntu,nginx"></p>
 - Two web servers with health probes and failover testing
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
 ## 🏅 Certifications
 
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS"> **AWS Certified Solutions Architect – Associate**: secure, resilient and cost-optimized AWS architecture
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="22" height="22" alt="Azure"> **Microsoft Azure Administrator (AZ-104)**: identity, governance, storage, compute and networking
-- <img src="https://img.shields.io/badge/Huawei-C7000B?logo=huawei&logoColor=white" alt="Huawei"> **HCCDA – Tech Essentials**: core Huawei Cloud services
+<p align="center"><img src="medals.svg" alt="Certified: AWS Solutions Architect Associate, Azure Administrator AZ-104, Huawei HCCDA Tech Essentials" width="100%"></p>
+
+| | Certification | Summary |
+|:-:|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="36" alt="AWS"> | **AWS Certified Solutions Architect – Associate** | Architecting secure, resilient, high-performing and cost-optimized solutions |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="36" alt="Azure"> | **Microsoft Certified: Azure Administrator Associate** | Administering identities, governance, storage, compute and virtual networks |
+| <img src="https://img.shields.io/badge/Huawei-C7000B?logo=huawei&logoColor=white" alt="Huawei"> | **HCCDA – Tech Essentials** | Foundational skills in core Huawei Cloud services |
 
 ## 📚 Courses and Training
 
-- 🖥️ VMware VCP-DCV (Data Center Virtualization) training
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS"> AWS Cloud Technical Essentials and AWS Fundamentals Specialization (Coursera)
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="22" height="22" alt="Linux"> Learning Linux for LFCA (LearnQuest, Coursera)
-- ⚙️ DevOps Prerequisite (KodeKloud)
-- 🤖 Prompt Engineering Specialization (Vanderbilt University, Coursera)
-- 🛠️ CompTIA A+ Core 1 (Coursera)
-- 🔧 Google Technical Support Fundamentals (Coursera)
+- ➤ 🖥️ VMware VCP-DCV (Data Center Virtualization) training
+- ➤ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS"> AWS Cloud Technical Essentials and AWS Fundamentals Specialization (Coursera)
+- ➤ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="22" height="22" alt="Linux"> Learning Linux for LFCA (LearnQuest, Coursera)
+- ➤ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" alt="DevOps"> DevOps Prerequisite (KodeKloud)
+- ➤ 🤖 Prompt Engineering Specialization (Vanderbilt University, Coursera)
+- ➤ 🛠️ CompTIA A+ Core 1 (Coursera)
+- ➤ 🔧 Google Technical Support Fundamentals (Coursera)
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
