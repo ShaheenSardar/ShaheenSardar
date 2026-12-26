@@ -1,25 +1,10 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=46&duration=2500&pause=4000&color=E879F9&center=true&vCenter=true&width=750&height=70&lines=SHAHEEN+SARDAR" alt="Shaheen Sardar"></p>
+<h1 align="center"><b>SHAHEEN SARDAR</b></h1>
 <h3 align="center"><b>☁️ Cloud Engineer | AWS • Microsoft Azure • Huawei Cloud</b></h3>
 
-<p align="center">
-<a href="#certifications"><img src="https://img.shields.io/badge/AWS-Solutions_Architect-FF9900?style=for-the-badge" alt="AWS Solutions Architect Associate"></a>
-<a href="#certifications"><img src="https://img.shields.io/badge/Azure-AZ--104-0078D4?style=for-the-badge" alt="Azure AZ-104"></a>
-<a href="#certifications"><img src="https://img.shields.io/badge/Huawei-HCCDA-C7000B?style=for-the-badge" alt="Huawei HCCDA"></a>
-</p>
-<p align="center">
-<a href="https://www.linkedin.com/in/imshaheensardar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:imshaheensardar.it@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge" alt="Email"></a>
-<a href="https://github.com/ShaheenSardar"><img src="https://img.shields.io/badge/GitHub-ShaheenSardar-6e40c9?style=for-the-badge" alt="GitHub"></a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/imshaheensardar">LinkedIn</a> &nbsp;|&nbsp; <a href="mailto:imshaheensardar.it@gmail.com">Email</a> &nbsp;|&nbsp; <a href="https://github.com/ShaheenSardar">GitHub</a></p>
+<p align="center"><a href="#about">About</a> &nbsp;|&nbsp; <a href="#projects">Projects</a> &nbsp;|&nbsp; <a href="#certifications">Certifications</a> &nbsp;|&nbsp; <a href="#courses">Courses</a> &nbsp;|&nbsp; <a href="#skills">Skills</a> &nbsp;|&nbsp; <a href="#experience">Experience</a></p>
 
-<p align="center">
-<a href="#about"><img src="https://img.shields.io/badge/About-7c3aed?style=for-the-badge" alt="About"></a>
-<a href="#projects"><img src="https://img.shields.io/badge/Projects-db2777?style=for-the-badge" alt="Projects"></a>
-<a href="#certifications"><img src="https://img.shields.io/badge/Certifications-d97706?style=for-the-badge" alt="Certifications"></a>
-<a href="#courses"><img src="https://img.shields.io/badge/Courses-059669?style=for-the-badge" alt="Courses"></a>
-<a href="#skills"><img src="https://img.shields.io/badge/Skills-0891b2?style=for-the-badge" alt="Skills"></a>
-<a href="#experience"><img src="https://img.shields.io/badge/Experience-dc2626?style=for-the-badge" alt="Experience"></a>
-</p>
+
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Cloud+Engineer;Secure+and+Reliable+Cloud+Infrastructure;AWS+%7C+Azure+%7C+Huawei+Certified" alt="Cloud Engineer"></p>
 
@@ -49,7 +34,7 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 
 <p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=aws,docker,linux,bash" height="36" alt="aws,docker,linux,bash"></p>
 
-<a href="https://github.com/ShaheenSardar/aws-container-self-healing"><img src="https://img.shields.io/badge/Open_Project-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Open project"></a>
+**[View project →](https://github.com/ShaheenSardar/aws-container-self-healing)**
 - Built automated failure detection and container recovery, tested in 60 trials
 - Cut mean recovery from about 288 seconds to 106 seconds, **63.18% faster**
 
@@ -58,7 +43,7 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 
 <p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=linux" height="36" alt="linux"></p>
 
-<a href="https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity"><img src="https://img.shields.io/badge/Open_Project-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Open project"></a>
+**[View project →](https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity)**
 - Independently built a VMware environment that recovers from failure
 - Tested recovery times and wrote the recovery and continuity plan
 
@@ -74,7 +59,7 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 
 <p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=azure,ubuntu,nginx" height="36" alt="azure,ubuntu,nginx"></p>
 
-<a href="https://github.com/ShaheenSardar/azure-high-availability-web-app"><img src="https://img.shields.io/badge/Open_Project-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Open project"></a>
+**[View project →](https://github.com/ShaheenSardar/azure-high-availability-web-app)**
 - Two web servers with health probes and failover testing
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
@@ -83,36 +68,26 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 
 ## 🏅 Certifications
 
-<p align="center"><img src="medals.svg" alt="Certified: AWS Solutions Architect Associate, Azure Administrator AZ-104, Huawei HCCDA Tech Essentials" width="100%"></p>
+<h3 align="center">AWS Certified Solutions Architect – Associate</h3>
+<p align="center">Secure, resilient and cost-optimized AWS architecture</p>
 
-| | Certification | Summary |
-|:-:|---|---|
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="36" alt="AWS"> | **AWS Certified Solutions Architect – Associate** | Architecting secure, resilient, high-performing and cost-optimized solutions |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="36" alt="Azure"> | **Microsoft Certified: Azure Administrator Associate** | Administering identities, governance, storage, compute and virtual networks |
-| <img src="https://img.shields.io/badge/Huawei-C7000B?logo=huawei&logoColor=white" alt="Huawei"> | **HCCDA – Tech Essentials** | Foundational skills in core Huawei Cloud services |
+<h3 align="center">Microsoft Certified: Azure Administrator Associate (AZ-104)</h3>
+<p align="center">Identity, governance, storage, compute and virtual networks</p>
 
-<p align="center">
-<a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/"><img src="https://img.shields.io/badge/AWS_Certification-View-232F3E?style=for-the-badge" alt="About the AWS certification"></a>
-<a href="https://learn.microsoft.com/credentials/certifications/azure-administrator/"><img src="https://img.shields.io/badge/Azure_AZ--104-View-0078D4?style=for-the-badge" alt="About AZ-104"></a>
-<a href="https://www.huaweicloud.com/intl/en-us/"><img src="https://img.shields.io/badge/Huawei_HCCDA-View-C7000B?style=for-the-badge&logo=huawei&logoColor=white" alt="Huawei Cloud"></a>
-</p>
+<h3 align="center">Huawei HCCDA – Tech Essentials</h3>
+<p align="center">Core Huawei Cloud services</p>
 
 <a name="courses"></a>
 
 ## 📚 Courses and Training
 
-<details open>
-<summary><b>View courses and training</b></summary>
-
-- 🖥️ VMware VCP-DCV (Data Center Virtualization) training
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS"> AWS Cloud Technical Essentials and AWS Fundamentals Specialization (Coursera)
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="22" height="22" alt="Linux"> Learning Linux for LFCA (LearnQuest, Coursera)
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" alt="DevOps"> DevOps Prerequisite (KodeKloud)
-- 🤖 Prompt Engineering Specialization (Vanderbilt University, Coursera)
-- 🛠️ CompTIA A+ Core 1 (Coursera)
-- 🔧 Google Technical Support Fundamentals (Coursera)
-
-</details>
+- VMware VCP-DCV (Data Center Virtualization) training
+- AWS Cloud Technical Essentials and AWS Fundamentals Specialization (Coursera)
+- Learning Linux for LFCA (LearnQuest, Coursera)
+- DevOps Prerequisite (KodeKloud)
+- Prompt Engineering Specialization (Vanderbilt University, Coursera)
+- CompTIA A+ Core 1 (Coursera)
+- Google Technical Support Fundamentals (Coursera)
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
