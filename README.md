@@ -3,7 +3,18 @@
 <h1 align="center"><b>SHAHEEN SARDAR</b></h1>
 <h3 align="center"><b>☁️ Cloud Engineer | AWS • Microsoft Azure • Huawei Cloud</b></h3>
 
+<p align="center">
+<a href="#about"><img src="https://img.shields.io/badge/About-1e3a8a?style=for-the-badge" alt="About"></a>
+<a href="#projects"><img src="https://img.shields.io/badge/Projects-1e3a8a?style=for-the-badge" alt="Projects"></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/Certifications-1e3a8a?style=for-the-badge" alt="Certifications"></a>
+<a href="#courses"><img src="https://img.shields.io/badge/Courses-1e3a8a?style=for-the-badge" alt="Courses"></a>
+<a href="#skills"><img src="https://img.shields.io/badge/Skills-1e3a8a?style=for-the-badge" alt="Skills"></a>
+<a href="#experience"><img src="https://img.shields.io/badge/Experience-1e3a8a?style=for-the-badge" alt="Experience"></a>
+</p>
+
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Cloud+Engineer;Secure+and+Reliable+Cloud+Infrastructure;AWS+%7C+Azure+%7C+Huawei+Certified" alt="Cloud Engineer"></p>
+
+<a name="about"></a>
 
 ## 👩‍💻 About Me
 
@@ -21,12 +32,16 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 
 <p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="" width="100%"></p>
 
+<a name="projects"></a>
+
 ## 🚀 Featured Projects
 
 ### ♻️ [Self-Healing Docker Applications on AWS](https://github.com/ShaheenSardar/aws-container-self-healing)
 *Linux · Docker · Bash · CloudWatch · Lambda · Systems Manager*
 
 <p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=aws,docker,linux,bash" height="36" alt="aws,docker,linux,bash"></p>
+
+<a href="https://github.com/ShaheenSardar/aws-container-self-healing"><img src="https://img.shields.io/badge/Open_Project-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Open project"></a>
 - Built automated failure detection and container recovery, tested in 60 trials
 - Cut mean recovery from about 288 seconds to 106 seconds, **63.18% faster**
 
@@ -34,6 +49,8 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 *Final Year Project · vSphere · ESXi*
 
 <p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=linux" height="36" alt="linux"></p>
+
+<a href="https://github.com/ShaheenSardar/vmware-disaster-recovery-business-continuity"><img src="https://img.shields.io/badge/Open_Project-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Open project"></a>
 - Independently built a VMware environment that recovers from failure
 - Tested recovery times and wrote the recovery and continuity plan
 
@@ -48,9 +65,13 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 *Ubuntu · Nginx · Azure Load Balancer*
 
 <p><b>Tools used:</b><br><img src="https://skillicons.dev/icons?i=azure,ubuntu,nginx" height="36" alt="azure,ubuntu,nginx"></p>
+
+<a href="https://github.com/ShaheenSardar/azure-high-availability-web-app"><img src="https://img.shields.io/badge/Open_Project-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Open project"></a>
 - Two web servers with health probes and failover testing
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
+
+<a name="certifications"></a>
 
 ## 🏅 Certifications
 
@@ -62,7 +83,18 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="36" alt="Azure"> | **Microsoft Certified: Azure Administrator Associate** | Administering identities, governance, storage, compute and virtual networks |
 | <img src="https://img.shields.io/badge/Huawei-C7000B?logo=huawei&logoColor=white" alt="Huawei"> | **HCCDA – Tech Essentials** | Foundational skills in core Huawei Cloud services |
 
+<p align="center">
+<a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/"><img src="https://img.shields.io/badge/AWS_Certification-View-232F3E?style=for-the-badge" alt="About the AWS certification"></a>
+<a href="https://learn.microsoft.com/credentials/certifications/azure-administrator/"><img src="https://img.shields.io/badge/Azure_AZ--104-View-0078D4?style=for-the-badge" alt="About AZ-104"></a>
+<a href="https://www.huaweicloud.com/intl/en-us/"><img src="https://img.shields.io/badge/Huawei_HCCDA-View-C7000B?style=for-the-badge&logo=huawei&logoColor=white" alt="Huawei Cloud"></a>
+</p>
+
+<a name="courses"></a>
+
 ## 📚 Courses and Training
+
+<details open>
+<summary><b>▶ Click to show or hide my courses</b></summary>
 
 - ➤ 🖥️ VMware VCP-DCV (Data Center Virtualization) training
 - ➤ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS"> AWS Cloud Technical Essentials and AWS Fundamentals Specialization (Coursera)
@@ -71,6 +103,8 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 - ➤ 🤖 Prompt Engineering Specialization (Vanderbilt University, Coursera)
 - ➤ 🛠️ CompTIA A+ Core 1 (Coursera)
 - ➤ 🔧 Google Technical Support Fundamentals (Coursera)
+
+</details>
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
 
@@ -83,6 +117,8 @@ I am a **Cloud Engineer** focused on designing, deploying and operating **secure
 Troubleshooting · Problem Solving · Technical Documentation · Communication · Adaptability · Continuous Learning
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
+
+<a name="skills"></a>
 
 ## 🧰 Tools and Technical Skills
 
@@ -110,6 +146,8 @@ Troubleshooting · Problem Solving · Technical Documentation · Communication �
 - **Cloud:** AWS, Microsoft Azure, Huawei Cloud, IAM, CloudWatch
 
 <p align="center"><img src="divider.svg" alt="" width="100%"></p>
+
+<a name="experience"></a>
 
 ## 💼 Experience
 - **Cloud Engineer**, DigiSync Technologies · Aug 2025 – Oct 2026 · Remote
